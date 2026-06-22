@@ -1,0 +1,63 @@
+name: blockr pipeline
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+  schedule:
+    # Daily at 06:00 UTC. Useful when the read block hits a live API; harmless
+    # for a committed fixture.
+    - cron: "0 6 * * *"
+
+jobs:
+  # The data pipeline: runs the blockr-generated script headlessly, asserts on
+  # the output, and uploads it. No Shiny, no browser, CRAN deps only.
+  pipeline:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: r-lib/actions/setup-r@v2
+        with:
+          use-public-rspm: true
+
+      - uses: r-lib/actions/setup-r-dependencies@v2
+        with:
+          packages: |
+            any::dplyr
+            any::readr
+
+      - name: Run pipeline
+        run: Rscript pipeline.R
+
+      - name: Check output
+        run: Rscript tests/test-output.R
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cat_breeds_clean
+          path: cat_breeds_clean.csv
+
+  # Gate: the authored board still constructs against the pinned block
+  # versions. Installs blockr.* from the BMS r-universe (binary, fast).
+  validate-board:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: r-lib/actions/setup-r@v2
+        with:
+          use-public-rspm: true
+          extra-repositories: https://bristolmyerssquibb.r-universe.dev
+
+      - uses: r-lib/actions/setup-r-dependencies@v2
+        with:
+          packages: |
+            any::blockr.core
+            any::blockr.io
+            any::blockr.dplyr
+
+      - name: Validate board
+        run: Rscript R/board.R

@@ -1,0 +1,68 @@
+"name","origin","country_code","temperament","weight_kg_min","weight_kg_max","weight_kg","life_span_min","life_span_max","life_span","indoor","lap","adaptability","affection_level","child_friendly","dog_friendly","energy_level","grooming","health_issues","intelligence","shedding_level","social_needs","stranger_friendly","vocalisation","hairless","hypoallergenic","rare"
+"Abyssinian","Egypt","EG","Active, Energetic, Independent, Intelligent, Gentle",3,5,4,14,15,14.5,0,1,5,5,3,4,5,1,2,5,2,5,5,1,0,0,0
+"Aegean","Greece","GR","Affectionate, Social, Intelligent, Playful, Active",3,5,4,9,12,10.5,0,,5,4,4,4,3,3,1,3,3,4,4,3,0,0,0
+"American Bobtail","United States","US","Intelligent, Interactive, Lively, Playful, Sensitive",3,7,5,11,15,13,0,1,5,5,4,5,3,1,1,5,3,3,3,3,0,0,0
+"American Curl","United States","US","Affectionate, Curious, Intelligent, Interactive, Lively, Playful, Social",2,5,3.5,12,16,14,0,1,5,5,4,5,3,2,1,3,3,3,3,3,0,0,0
+"American Shorthair","United States","US","Active, Curious, Easy Going, Playful, Calm",4,7,5.5,15,17,16,0,1,5,5,4,5,3,1,3,3,3,4,3,3,0,0,0
+"American Wirehair","United States","US","Affectionate, Curious, Gentle, Intelligent, Interactive, Lively, Loyal, Playful, Sensible, Social",4,7,5.5,14,18,16,0,1,5,5,4,5,3,1,3,3,1,3,3,3,0,0,0
+"Arabian Mau","United Arab Emirates","AE","Affectionate, Agile, Curious, Independent, Playful, Loyal",4,7,5.5,12,14,13,0,,5,5,4,5,4,1,1,3,1,3,3,1,0,0,0
+"Australian Mist","Australia","AU","Lively, Social, Fun-loving, Relaxed, Affectionate",3,7,5,12,16,14,0,1,5,5,4,5,4,3,1,4,3,4,4,3,0,0,0
+"Balinese","United States","US","Affectionate, Intelligent, Playful",2,5,3.5,10,15,12.5,0,,5,5,4,5,5,3,3,5,3,5,5,5,0,1,0
+"Bambino","United States","US","Affectionate, Lively, Friendly, Intelligent",2,4,3,12,14,13,0,1,5,5,4,5,5,1,1,5,1,3,3,3,1,0,0
+"Bengal","United States","US","Alert, Agile, Energetic, Demanding, Intelligent",3,7,5,12,15,13.5,0,0,5,5,4,5,5,1,3,5,3,5,3,5,0,1,0
+"Birman","France","FR","Affectionate, Active, Gentle, Social",3,7,5,14,15,14.5,0,1,5,5,4,5,3,2,1,3,3,4,3,1,0,0,0
+"Bombay","United States","US","Affectionate, Dependent, Gentle, Intelligent, Playful",3,5,4,12,16,14,0,1,5,5,4,5,3,1,3,5,3,4,4,5,0,0,0
+"British Longhair","United Kingdom","GB","Affectionate, Easy Going, Independent, Intelligent, Loyal, Social",4,8,6,12,14,13,0,,5,5,4,5,4,5,1,5,1,3,4,1,0,0,0
+"British Shorthair","United Kingdom","GB","Affectionate, Easy Going, Gentle, Loyal, Patient, calm",5,9,7,12,17,14.5,0,1,5,4,4,5,2,2,2,3,4,3,2,1,0,0,0
+"Burmese","Burma","MM","Curious, Intelligent, Gentle, Social, Interactive, Playful, Lively",3,5,4,15,16,15.5,0,1,5,5,4,5,4,1,3,5,3,5,5,5,0,1,0
+"Burmilla","United Kingdom","GB","Easy Going, Friendly, Intelligent, Lively, Playful, Social",3,6,4.5,10,15,12.5,0,1,5,5,4,4,3,3,3,3,3,4,3,5,0,0,0
+"California Spangled","United States","US","Affectionate, Curious, Intelligent, Loyal, Social",5,7,6,10,14,12,0,,5,5,4,5,5,1,1,5,1,3,4,1,0,0,0
+"Chantilly-Tiffany","United States","US","Affectionate, Demanding, Interactive, Loyal",3,5,4,14,16,15,0,1,5,5,4,5,4,5,1,5,5,3,4,5,0,0,0
+"Chartreux","France","FR","Affectionate, Loyal, Intelligent, Social, Lively, Playful",3,7,5,12,15,13.5,0,1,5,5,4,5,2,1,2,4,3,5,5,1,0,1,0
+"Chausie","Egypt","EG","Affectionate, Intelligent, Playful, Social",3,7,5,12,14,13,0,,5,5,4,5,4,3,1,5,3,3,4,1,0,0,0
+"Cheetoh","United States","US","Affectionate, Gentle, Intelligent, Social",4,7,5.5,12,14,13,0,,5,5,4,5,4,1,1,5,1,3,4,5,0,0,0
+"Colorpoint Shorthair","United States","US","Affectionate, Intelligent, Playful, Social",2,5,3.5,12,16,14,0,1,3,4,4,4,4,2,2,5,3,4,2,5,0,0,0
+"Cornish Rex","United Kingdom","GB","Affectionate, Intelligent, Active, Curious, Playful",2,4,3,11,14,12.5,0,1,5,5,4,5,5,1,2,5,1,5,3,1,0,1,0
+"Cymric","Canada","CA","Gentle, Loyal, Intelligent, Playful",4,6,5,8,14,11,0,1,5,5,4,5,5,3,3,5,5,5,3,3,0,0,0
+"Cyprus","Cyprus","CY","Affectionate, Social",4,7,5.5,12,15,13.5,0,1,5,5,4,5,4,3,1,3,3,3,4,3,0,0,0
+"Devon Rex","United Kingdom","GB","Highly interactive, Mischievous, Loyal, Social, Playful",2,5,3.5,10,15,12.5,0,1,5,5,4,5,5,1,3,5,1,5,5,1,0,1,0
+"Donskoy","Russia","RU","Playful, affectionate, loyal, social",5,6,5.5,12,15,13.5,0,,4,4,3,3,4,2,3,3,1,5,5,2,1,0,1
+"Dragon Li","China","CN","Intelligent, Friendly, Gentle, Loving, Loyal",4,6,5,12,15,13.5,1,,3,3,3,3,3,1,1,3,3,4,3,3,0,0,0
+"Egyptian Mau","Egypt","EG","Agile, Dependent, Gentle, Intelligent, Lively, Loyal, Playful",3,6,4.5,18,20,19,0,1,2,5,3,3,5,1,3,4,3,4,2,3,0,0,0
+"European Burmese","Burma","MM","Sweet, Affectionate, Loyal",3,6,4.5,10,15,12.5,0,1,5,5,4,4,4,1,4,5,3,5,5,4,0,0,0
+"Exotic Shorthair","United States","US","Affectionate, Sweet, Loyal, Quiet, Peaceful",3,6,4.5,12,15,13.5,0,1,5,5,3,3,3,2,3,3,2,4,2,1,0,0,0
+"Havana Brown","United Kingdom","GB","Affectionate, Curious, Demanding, Friendly, Intelligent, Playful",3,5,4,10,15,12.5,0,1,5,5,4,5,3,1,1,5,3,5,3,1,0,0,0
+"Himalayan","United States","US","Dependent, Gentle, Intelligent, Quiet, Social",3,6,4.5,9,15,12,0,1,5,5,2,2,1,5,3,3,4,4,2,1,0,0,0
+"Japanese Bobtail","Japan","JP","Active, Agile, Clever, Easy Going, Intelligent, Lively, Loyal, Playful, Social",2,5,3.5,14,16,15,0,1,5,5,4,5,5,1,1,5,3,5,5,5,0,0,0
+"Javanese","United States","US","Active, Devoted, Intelligent, Playful",2,5,3.5,10,12,11,0,,4,5,4,4,5,1,3,5,2,5,3,5,0,1,0
+"Khao Manee","Thailand","TH","Calm, Relaxed, Talkative, Playful, Warm",4,6,5,10,12,11,0,1,4,4,3,3,3,3,1,4,3,3,3,5,0,0,0
+"Korat","Thailand","TH","Active, Loyal, highly intelligent, Expressive, Trainable",3,5,4,10,15,12.5,0,,5,5,4,5,3,1,1,5,3,5,2,3,0,0,1
+"Kurilian","Russia","RU","Independent, highly intelligent, clever, inquisitive, sociable, playful, trainable",4,7,5.5,15,20,17.5,0,,5,5,5,5,5,1,1,5,2,5,5,3,0,0,0
+"LaPerm","Thailand","TH","Affectionate, Friendly, Gentle, Intelligent, Playful, Quiet",3,5,4,10,15,12.5,0,1,5,5,4,5,4,1,1,5,3,4,4,3,0,1,0
+"Maine Coon","United States","US","Adaptable, Intelligent, Loving, Gentle, Independent",5,8,6.5,12,15,13.5,0,1,5,5,4,5,3,3,3,5,3,3,5,1,0,0,0
+"Malayan","United Kingdom","GB","Affectionate, Interactive, Playful, Social",3,6,4.5,12,18,15,0,,5,5,4,5,5,1,1,3,1,3,3,5,0,0,0
+"Manx","Isle of Man","IM","Easy Going, Intelligent, Loyal, Playful, Social",3,6,4.5,12,14,13,0,1,5,5,4,5,5,1,3,5,5,5,3,3,0,0,0
+"Munchkin","United States","US","Agile, Easy Going, Intelligent, Playful",2,4,3,10,15,12.5,0,1,5,5,4,5,4,2,3,5,3,5,5,3,0,0,0
+"Nebelung","United States","US","Gentle, Quiet, Shy, Playful",3,5,4,11,16,13.5,0,1,5,5,4,4,3,3,2,5,3,3,3,1,0,0,1
+"Norwegian Forest Cat","Norway","NO","Sweet, Active, Intelligent, Social, Playful, Lively, Curious",4,7,5.5,12,16,14,0,,5,5,4,5,3,2,3,4,3,5,5,1,0,0,0
+"Ocicat","United States","US","Active, Agile, Curious, Demanding, Friendly, Gentle, Lively, Playful, Social",3,7,5,12,14,13,0,,5,5,4,5,5,1,3,5,3,5,5,3,0,1,0
+"Oriental","United States","US","Energetic, Affectionate, Intelligent, Social, Playful, Curious",2,5,3.5,12,14,13,0,1,5,5,4,5,5,1,3,5,3,5,3,5,0,1,0
+"Persian","Iran (Persia)","IR","Affectionate, loyal, Sedate, Quiet",4,6,5,14,15,14.5,0,1,5,5,2,2,1,5,3,3,4,4,2,1,0,0,0
+"Pixie-bob","United States","US","Affectionate, Social, Intelligent, Loyal",4,8,6,13,16,14.5,0,1,5,5,4,5,4,1,2,5,3,4,4,1,0,0,0
+"Ragamuffin","United States","US","Affectionate, Friendly, Gentle, Calm",4,9,6.5,12,16,14,0,1,5,5,4,5,3,3,3,5,3,3,5,1,0,0,0
+"Ragdoll","United States","US","Affectionate, Friendly, Gentle, Quiet, Easygoing",5,9,7,12,17,14.5,0,1,5,5,4,5,3,2,3,3,3,5,3,1,0,0,0
+"Russian Blue","Russia","RU","Active, Dependent, Easy Going, Gentle, Intelligent, Loyal, Playful, Quiet",2,5,3.5,10,16,13,0,1,3,3,3,3,3,3,1,3,3,3,1,1,0,1,0
+"Savannah","United States","US","Curious, Social, Intelligent, Loyal, Outgoing, Adventurous, Affectionate",4,11,7.5,17,20,18.5,0,,5,5,4,5,5,1,1,5,3,5,5,1,0,0,0
+"Scottish Fold","United Kingdom","GB","Affectionate, Intelligent, Loyal, Playful, Social, Sweet, Loving",2,5,3.5,11,14,12.5,0,,5,5,4,5,3,1,4,3,3,3,3,1,0,0,0
+"Selkirk Rex","United States","US","Active, Affectionate, Dependent, Gentle, Patient, Playful, Quiet, Social",3,7,5,14,15,14.5,0,1,5,5,4,5,3,2,4,3,1,3,3,3,0,1,0
+"Siamese","Thailand","TH","Active, Agile, Clever, Sociable, Loving, Energetic",4,7,5.5,12,15,13.5,0,1,5,5,4,5,5,1,1,5,2,5,5,5,0,1,0
+"Siberian","Russia","RU","Curious, Intelligent, Loyal, Sweet, Agile, Playful, Affectionate",4,7,5.5,12,15,13.5,0,1,5,5,4,5,5,2,2,5,3,4,3,1,0,1,0
+"Singapura","Singapore","SP","Affectionate, Curious, Easy Going, Intelligent, Interactive, Lively, Loyal",2,4,3,12,15,13.5,0,1,5,5,4,5,5,1,1,5,3,5,5,1,0,0,0
+"Snowshoe","United States","US","Affectionate, Social, Intelligent, Sweet-tempered",3,5,4,14,19,16.5,0,1,5,5,4,5,4,3,1,5,3,4,4,5,0,0,0
+"Somali","Somalia","SO","Mischievous, Tenacious, Intelligent, Affectionate, Gentle, Interactive, Loyal",3,5,4,12,16,14,0,,5,5,3,4,5,3,2,5,4,5,5,1,0,0,0
+"Sphynx","Canada","CA","Loyal, Inquisitive, Friendly, Quiet, Gentle",3,5,4,12,14,13,0,1,5,5,4,5,3,2,4,5,1,5,5,5,1,1,1
+"Tonkinese","Canada","CA","Curious, Intelligent, Social, Lively, Outgoing, Playful, Affectionate",3,5,4,14,16,15,0,1,5,5,4,5,5,1,1,5,3,5,5,5,0,0,0
+"Toyger","United States","US","Playful, Social, Intelligent",3,7,5,12,15,13.5,0,1,5,5,4,5,5,1,2,5,3,3,5,5,0,0,0
+"Turkish Angora","Turkey","TR","Affectionate, Agile, Clever, Gentle, Intelligent, Playful, Social",2,5,3.5,15,18,16.5,0,,5,5,4,5,5,2,2,5,2,5,5,3,0,0,0
+"Turkish Van","Turkey","TR","Agile, Intelligent, Loyal, Playful, Energetic",3,9,6,12,17,14.5,0,,5,5,4,5,5,2,1,5,3,4,4,5,0,0,0
+"York Chocolate","United States","US","Playful, Social, Intelligent, Curious, Friendly",5,8,6.5,13,15,14,0,1,5,5,4,5,5,3,1,5,3,4,4,5,0,0,0

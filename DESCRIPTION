@@ -1,0 +1,19 @@
+Package: blockr.cicd.demo
+Title: Running a blockr Board End to End in CI
+Version: 0.1.0
+Authors@R:
+    person("David", "Granjon", role = c("aut", "cre"),
+           email = "dgranjon@ymail.com")
+Description: Demonstrates the recommended blockr CI/CD workflow: an authored
+    board as the source of truth, the reproducible R script blockr generates
+    from it, and a GitHub Actions pipeline that runs the script headlessly and
+    asserts on the output.
+License: GPL-3
+Encoding: UTF-8
+Imports:
+    dplyr,
+    readr
+Suggests:
+    blockr.core,
+    blockr.io,
+    blockr.dplyr
