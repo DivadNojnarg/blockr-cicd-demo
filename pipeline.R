@@ -1,27 +1,32 @@
-# Generated pipeline: the reproducible R code blockr exports from `R/board.R`
-# (the board's "Generate code" output). It is plain R with no Shiny and no
-# blockr runtime dependency, so it runs anywhere `Rscript` does.
+# Reproducible pipeline: the R code blockr exports from `R/board.R` via the
+# board's "Generate code" menu, run headlessly with no Shiny.
 #
-# Regenerate by editing the board, hitting "Generate code", and pasting here.
-# Keep it in sync with R/board.R.
+# The block expressions below are copied verbatim from blockr's output, with
+# only the file paths lifted to arguments so CI can point them at the committed
+# fixture. blockr names each block result after its id, so `read` feeds
+# `filter` feeds `write`.
 
-library(dplyr)
 library(readr)
+library(dplyr)
 
 args   <- commandArgs(trailingOnly = TRUE)
 input  <- if (length(args) >= 1) args[[1]] else "data/cat_breeds.csv"
 output <- if (length(args) >= 2) args[[2]] else "cat_breeds_clean.csv"
 
-# read block
-data <- readr::read_csv(input, show_col_types = FALSE)
+# --- begin blockr-generated code -------------------------------------------
+read <- local(readr::read_csv(
+  file = input, col_names = TRUE, skip = 0, n_max = Inf, quote = "\"",
+  locale = readr::locale(encoding = "UTF-8"), show_col_types = FALSE
+))
 
-# filter block: child_friendly >= 4 AND origin in {US, UK}
-data <- dplyr::filter(
-  data,
-  child_friendly >= 4 & origin %in% c("United States", "United Kingdom")
-)
+filter <- local(dplyr::filter(
+  read, child_friendly >= 4 & origin %in% c("United States", "United Kingdom")
+))
 
-# write block
-readr::write_csv(data, output)
+write <- with(list(data = filter), {
+  readr::write_csv(x = data, file = output, quote = "all", na = "")
+  data
+})
+# --- end blockr-generated code ---------------------------------------------
 
-cat("Wrote", nrow(data), "rows to", output, "\n")
+cat("Wrote", nrow(write), "rows to", output, "\n")
